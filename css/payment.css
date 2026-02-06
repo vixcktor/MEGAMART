@@ -1,0 +1,49 @@
+header{ 
+    text-align: center;
+    background-color: aqua;
+}
+
+h1{
+    background-color: aqua;
+
+}
+
+
+
+
+h2{text-align: center;
+    text-decoration: underline;
+    
+    
+}
+p{
+    font-weight: bold;
+    font-size: 24px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+button{
+    padding: 15px 05px;
+    background-color: white;
+    color: black;
+}
+
+body{
+    background-color: black;
+    color: white;
+}
+
+
+footer{
+    text-align: center;
+    line-height: 60px;
+    color: black;
+    background-color: aqua;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+iframe{
+    width: 8o%;
+    height: 500px;
+}
